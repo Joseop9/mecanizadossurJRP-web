@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+
+<section id="empresa">
+    <h2>Empresa</h2>
+    <div class="card">
+        <p>Empresa ficticia fundada en 2026 dedicada al mecanizado industrial para sectores como automoción, aeronáutica e industria general.</p>
+        <ul>
+            <li>Misión: Ofrecer soluciones de mecanizado de alta precisión.</li>
+            <li>Visión: Ser empresa referente en innovación industrial.</li>
+            <li>Valores: Calidad, compromiso y mejora continua.</li>
+        </ul>
+    </div>
+</section>
+
+<section id="servicios">
+    <h2>Servicios</h2>
+    <div class="card">
+        <ul>
+            <li>Mecanizado CNC 3 y 5 ejes</li>
+            <li>Torneado CNC</li>
+            <li>Fabricación de piezas bajo plano</li>
+            <li>Prototipado industrial</li>
+            <li>Series cortas y medianas</li>
+        </ul>
+    </div>
+</section>
+
+<section id="maquinaria">
+    <h2>Maquinaria</h2>
+    <div class="card">
+        <ul>
+            <li>Centro de mecanizado vertical CNC</li>
+            <li>Torno CNC de precisión</li>
+            <li>Software CAD/CAM</li>
+            <li>Instrumentos de medición digital</li>
+        </ul>
+    </div>
+</section>
+
+<section id="digitalizacion">
+    <h2>Espacio Digital y Documentación</h2>
+    <div class="card">
+        <p><strong>Dominio:</strong> www.mecanizadosnortecnc.com</p>
+        <p><strong>Correos corporativos:</strong> gerencia@mecanizadosnortecnc.com</p>
+        <p><strong>Almacenamiento:</strong> Google Drive empresarial organizado por carpetas (Empresa, Clientes, Producción, Herramientas).</p>
+        <p><strong>Documentación generada:</strong></p>
+        <ul>
+            <li>Planos técnicos en PDF y DWG</li>
+            <li>Modelos 3D en STEP</li>
+            <li>Programas CNC (.nc)</li>
+            <li>Presupuestos y facturas digitales</li>
+        </ul>
+    </div>
+</section>
+
+<section id="seguridad">
+    <h2>Seguridad Informática</h2>
+    <div class="card">
+        <ul>
+            <li>Firewall empresarial</li>
+            <li>Antivirus profesional</li>
+            <li>Copias de seguridad automáticas</li>
+            <li>Autenticación en dos pasos</li>
+            <li>Certificado SSL en la web</li>
+        </ul>
+    </div>
+</section>
+
+<section id="contacto">
+    <h2>Contacto</h2>
+    <div class="card">
+        <p>Email: oficina@mecanizadosnortecnc.com</p>
+        <p>Teléfono: 600 000 000</p>
+        <p>Ubicación: Polígono Industrial Norte</p>
+    </div>
+</section>
+
+<footer>
+    <p>&copy; 2026 Mecanizados Norte CNC S.L. - Proyecto Intermodular</p>
+</footer>
+
+</body>
+</html>
